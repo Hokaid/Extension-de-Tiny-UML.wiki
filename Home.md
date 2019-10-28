@@ -25,6 +25,6 @@ La localización de los archivos relacionados al concepto se realizó a través 
 metodologías. Primero, se hizo uso del comando Hierarchy y las operaciones de debug
 para buscar clases relacionadas al control del modo de edición de las clases. También se indagó entre los vínculos de las diferentes clases del programa con estas clases ya localizadas hasta dar con los elementos relevantes de modificar, en este sentido se utilizó la exploración manual entre clases.
 
-![Screenshot](Lista_Ubicación_de_Concepto.png) 
+![](https://imgur.com/J3PEWfG)
 
 
