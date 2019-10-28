@@ -25,13 +25,13 @@ La localización de los archivos relacionados al concepto se realizó a través 
 metodologías. Primero, se hizo uso del comando Hierarchy y las operaciones de debug
 para buscar clases relacionadas al control del modo de edición de las clases. También se indagó entre los vínculos de las diferentes clases del programa con estas clases ya localizadas hasta dar con los elementos relevantes de modificar, en este sentido se utilizó la exploración manual entre clases.
 
-Aqui va imagen de ubicación de concepto
+<img width="729" height="550" src="https://github.com/Hokaid/Extension-de-Tiny-UML/blob/master/75534354_748758422238730_1471257840566927360_n.png">
 
 ### 3. Análisis de impacto
 
 Dado que la solicitud es puntualmente la adición de una característica específica, se pronosticó una modificación puntual, es decir un cambio localizado con lo que se espera muy bajo impacto.
 
-Aqui va imagen de analisis de impacto
+<img width="729" height="550" src="https://github.com/Hokaid/Extension-de-Tiny-UML/blob/master/74612500_463194181070646_5802839956103626752_n.png"> 
 
 
 
