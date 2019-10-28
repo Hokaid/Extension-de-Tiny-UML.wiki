@@ -1,4 +1,4 @@
-# Wiki de proyecto de mantenimiento y Extensión de Software Tiny UML
+# Wiki de proyecto de mantenimiento y Extensión de Software TinyUML
 
 ## Integrantes:
 
