@@ -1,1 +1,29 @@
-# Wiki de proyecto de mantenimiento de Software de Tiny UML
+# Wiki de proyecto de mantenimiento y Extensión de Software Tiny UML
+
+## Integrantes:
+
+* Geral Esteen Castillo Arredondo
+* Fiorella Barrientos Villalta
+* Franco Moloche Garcia
+
+## Descripción de TinyUML
+
+Tiny UML es un software que permite hacer diagramas basándose en el lenguaje unificado de modelado (UML). Asimismo, a dicho diagramador le faltan una gran cantidad de funcionalidades que la mayoría de diagramadores UML actuales tienen. En este proyecto, se tiene como objetivo añadir una de esas funcionalidades al software.
+
+## Cambio: Adicción de color a las clases de un diagrama
+
+### Solicitud de Cambio
+
+Se pide implementar una nueva funcionalidad al software TinyUML, enfocada en agregar la opción de poder añadir color a las clases de los diagramas. Para ello se deberá: 
+
+* Adicionar una paleta de colores en el modo de edición de elementos de una clase. 
+* Configurar el cambio de color de la clase a partir de la selección de un color en la paleta de colores. 
+
+### Ubicación del Concepto
+
+La localización de los archivos relacionados al concepto se realizó a través de varias
+metodologías. Primero, se hizo uso del comando Hierarchy y las operaciones de debug
+para buscar clases relacionadas al control del modo de edición de las clases. También se indagó entre los vínculos de las diferentes clases del programa con estas clases ya localizadas hasta dar con los elementos relevantes de modificar, en este sentido se utilizó la exploración manual entre clases.
+
+
+
