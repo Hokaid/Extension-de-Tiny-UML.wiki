@@ -12,19 +12,26 @@ Tiny UML es un software que permite hacer diagramas basándose en el lenguaje un
 
 ## Cambio: Adicción de color a las clases de un diagrama
 
-### Solicitud de Cambio
+### 1. Solicitud de Cambio
 
 Se pide implementar una nueva funcionalidad al software TinyUML, enfocada en agregar la opción de poder añadir color a las clases de los diagramas. Para ello se deberá: 
 
 * Adicionar una paleta de colores en el modo de edición de elementos de una clase. 
 * Configurar el cambio de color de la clase a partir de la selección de un color en la paleta de colores. 
 
-### Ubicación del Concepto
+### 2. Ubicación del Concepto
 
 La localización de los archivos relacionados al concepto se realizó a través de varias
 metodologías. Primero, se hizo uso del comando Hierarchy y las operaciones de debug
 para buscar clases relacionadas al control del modo de edición de las clases. También se indagó entre los vínculos de las diferentes clases del programa con estas clases ya localizadas hasta dar con los elementos relevantes de modificar, en este sentido se utilizó la exploración manual entre clases.
 
-![Lista de Ubicación de concepto](https://imgur.com/J3PEWfG)
+Aqui va imagen de ubicación de concepto
+
+### 3. Análisis de impacto
+
+Dado que la solicitud es puntualmente la adición de una característica específica, se pronosticó una modificación puntual, es decir un cambio localizado con lo que se espera muy bajo impacto.
+
+Aqui va imagen de analisis de impacto
+
 
 
