@@ -70,7 +70,7 @@ relaciones reales entre clases del sistema.
 La adición de la solicitud propuesta tiene, por lo menos, tres partes: : la formulación de una
 interfaz capaz de controlar el color de una clase y la implementación de la misma:
 
-* 
+* La primera modificación realizada fue hecha sobre la clase AbstractNode. Dicha modificación consiste en la agregación de una variable que represente el color del elemento, en este caso de las clases. 
 
 ### 7. Postfactoring
 
