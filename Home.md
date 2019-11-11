@@ -76,7 +76,7 @@ Aquí va postfactoring xd
 
 ### 8. Conclusión
 
-La intervención realizada en el sistema se concentró en tres tareas específicas: Construir
+La intervención realizada en el sistema se concentró en dos tareas específicas: Construir
 una paleta de colores sencilla para modificar el color de las clases diseñadas en el ambiente general y desarrollar la implementación del comportamiento asociado a la misma. Para ello, se intervino clases de diseño de las clases de un diagrama agregando nuevas características y se elaboró una clase que cumpla la función de paleta de colores para la asignación de colores a una clase, esto último a partir de mecanismos ya disponibles en el sistema.
 
 ### 9. Destacados de código fuente
