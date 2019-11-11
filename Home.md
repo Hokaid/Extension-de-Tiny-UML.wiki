@@ -60,14 +60,17 @@ estudio. Se ha seguido la siguiente nomenclatura: Negro para clases no revisadas
 importantes, Azul para clases identificadas y estudiadas, Rojo para clases modificadas y
 Verde para las clases que se proyectan a agregar. 
 
-<img width="729" height="550" src="https://github.com/Hokaid/Extension-de-Tiny-UML/blob/master/Proceso de aprendizaje.png">
+<img width="100%" src="https://github.com/Hokaid/Extension-de-Tiny-UML/blob/master/Proceso de aprendizaje.png">
 
 El diagrama anterior representa el modelo predicho para las modificaciones e incluye
 relaciones reales entre clases del sistema.
 
 ### 6. Actualización
 
-La adición de la solicitud propuesta tiene, por lo menos, tres partes:
+La adición de la solicitud propuesta tiene, por lo menos, tres partes: : la formulación de una
+interfaz capaz de controlar el color de una clase y la implementación de la misma:
+
+* 
 
 ### 7. Postfactoring
 
