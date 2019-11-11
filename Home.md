@@ -14,10 +14,10 @@ Tiny UML es un software que permite hacer diagramas basándose en el lenguaje un
 
 ### 1. Solicitud de Cambio
 
-Se pide implementar una nueva funcionalidad al software TinyUML, enfocada en agregar la opción de poder añadir color a las clases de los diagramas. Para ello se deberá: 
+Se pide implementar una nueva funcionalidad al software TinyUML, enfocada en agregar la opción de poder añadir color a los elementos de los diagramas. Para ello se deberá: 
 
-* Adicionar una paleta de colores en la barra de herramientas. 
-* Configurar el cambio de color de la clase a partir de la selección de un color en la paleta de colores. 
+* Permitir recibir entradas tipo ctrl + q, las cuales permitan efectuar el cambio de color de elementos. 
+* Configurar el cambio de color del elemento a partir de la selección de un color usando comandos. 
 
 ### 2. Ubicación del Concepto
 
