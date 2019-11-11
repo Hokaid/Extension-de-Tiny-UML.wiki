@@ -54,4 +54,16 @@ modificación no interviene ningún procedimiento propio del programa.
 Se estima que será preciso producir nuevas clases para desarrollar las funcionalidades
 completas.
 
+### 5. El proceso de aprendizaje
+
+En el siguiente diagrama se ilustran las clases revisadas y relacionadas a la solicitud en
+estudio. Se ha seguido la siguiente nomenclatura: Negro para clases no revisadas pero
+importantes, Azul para clases identificadas y estudiadas, Rojo para clases modificadas y
+Verde para las clases que se proyectan a agregar. 
+
+(Espacio para imagen)
+
+El diagrama anterior representa el modelo predicho para las modificaciones e incluye
+relaciones reales entre clases del sistema.
+
 
