@@ -83,11 +83,6 @@ un nuevo modulo, el cual permita modificar el color de las clases diseñadas en 
 
 ### 9. Destacados de código fuente
 
-
-<p align="center">
-<a href="https://imgflip.com/gif/3g12ia"><img src="https://i.imgflip.com/3g12ia.gif" title="made at imgflip.com"/></a>
-</p>  
-
 <p align="center">
    <img width="70%" src="https://github.com/Hokaid/Extension-de-Tiny-UML/blob/master/imgs/Code_Image_1.jpeg">
 </p>   
@@ -115,4 +110,6 @@ un nuevo modulo, el cual permita modificar el color de las clases diseñadas en 
 
 ### 10. Anexos
 
-(Imágenes del programa con la modificación funcionando)
+<p align="center">
+<a href="https://imgflip.com/gif/3g12ia"><img src="https://i.imgflip.com/3g12ia.gif" title="made at imgflip.com"/></a>
+</p>  
