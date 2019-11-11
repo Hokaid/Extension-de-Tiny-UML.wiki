@@ -14,6 +14,35 @@ Tiny UML es un software que permite hacer diagramas basándose en el lenguaje un
 
 ### 1. Solicitud de Cambio
 
+<p align="center">
+<a href="https://imgflip.com/gif/3g12ia"><img src="https://i.imgflip.com/3g12ia.gif" title="made at imgflip.com"/></a>
+</p>  
+
+<p align="center">
+   <img width="70%" src="https://github.com/Hokaid/Extension-de-Tiny-UML/blob/master/imgs/Code_Image_1.jpeg">
+</p>   
+
+<p align="center">
+   <img width="70%" src="https://github.com/Hokaid/Extension-de-Tiny-UML/blob/master/imgs/Code_Image_2.jpeg">
+</p>   
+
+<p align="center">
+   <img width="70%" src="https://github.com/Hokaid/Extension-de-Tiny-UML/blob/master/imgs/Code_Image_3.jpeg">
+</p>   
+
+<p align="center">
+   <img width="70%" src="https://github.com/Hokaid/Extension-de-Tiny-UML/blob/master/imgs/Code_Image_4.jpeg">
+</p>   
+
+<p align="center">
+   <img width="70%" src="https://github.com/Hokaid/Extension-de-Tiny-UML/blob/master/imgs/Code_Image_5.jpeg">
+</p>   
+
+<p align="center">
+   <img width="70%"src="https://github.com/Hokaid/Extension-de-Tiny-UML/blob/master/imgs/Code_Image_6.jpeg">
+</p>   
+
+
 Se pide implementar una nueva funcionalidad al software TinyUML, enfocada en agregar la opción de poder añadir color a las clases de los diagramas. Para ello se deberá: 
 
 * Permitir recibir entradas tipo q, las cuales permitan efectuar el cambio de color de las clases. 
