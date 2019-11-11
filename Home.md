@@ -33,6 +33,25 @@ Dado que la solicitud es puntualmente la adición de una característica especí
 
 <img width="729" height="550" src="https://github.com/Hokaid/Extension-de-Tiny-UML/blob/master/Lista_Analisis_de_Impacto.png">
 
+### 4. Prefactoring
 
+Para la implementación del requerimiento solicitado se debe, en primer lugar, localizar los
+archivos que controlen conceptos claves relacionados. En este caso, se indaga en el
+programa por el código encargado de:
+
+* Controlar la “edición” de el color de las clases.
+* Controladores de la barra de herramientas principal, donde debe de añadirse la paleta de colores.
+
+Las características antes mencionadas están parcialmente identificadas tras el proceso de
+búsqueda del concepto.
+Para poder implementar la solución, se requerirá necesariamente el confeccionamiento de
+una paleta de colores, la cual debe mostrarse en la barra de herramientas. Se debe mostrar una serie de colores básicos, los cuales al ser seleccionados, deben de poder ser asignados a una clase. Asimismo, la clase debe mostrarse con el color cambiado. Esta modificación es una agregación puntual de funcionalidad sobre el sistema. En
+primera instancia, esto debe reflejarse en un cambio localizado en el código fuente, con lo
+que no deberían propagarse problemas de ningún tipo al efectuar la implementación de la
+solución correctamente, así como tampoco deberían verse afectadas otras
+funcionalidades nativas de la versión de TinyUML que se está modificando, esto pues la
+modificación no interviene ningún procedimiento propio del programa.
+Se estima que será preciso producir nuevas clases para desarrollar las funcionalidades
+completas.
 
 
