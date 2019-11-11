@@ -66,4 +66,8 @@ Verde para las clases que se proyectan a agregar.
 El diagrama anterior representa el modelo predicho para las modificaciones e incluye
 relaciones reales entre clases del sistema.
 
+### 6. Actualización
+
+La adición de la solicitud propuesta tiene, por lo menos, tres partes:
+
 
