@@ -14,10 +14,10 @@ Tiny UML es un software que permite hacer diagramas basándose en el lenguaje un
 
 ### 1. Solicitud de Cambio
 
-Se pide implementar una nueva funcionalidad al software TinyUML, enfocada en agregar la opción de poder añadir color a los elementos de los diagramas. Para ello se deberá: 
+Se pide implementar una nueva funcionalidad al software TinyUML, enfocada en agregar la opción de poder añadir color a las clases de los diagramas. Para ello se deberá: 
 
-* Permitir recibir entradas tipo ctrl + q, las cuales permitan efectuar el cambio de color de elementos. 
-* Configurar el cambio de color del elemento a partir de la selección de un color usando comandos. 
+* Permitir recibir entradas tipo ctrl + q, las cuales permitan efectuar el cambio de color de las clases. 
+* Configurar el cambio de color de la clase a partir de la selección de un color usando comandos. 
 
 ### 2. Ubicación del Concepto
 
@@ -40,12 +40,11 @@ archivos que controlen conceptos claves relacionados. En este caso, se indaga en
 programa por el código encargado de:
 
 * Controlar la “edición” de el color de las clases.
-* Controladores de la barra de herramientas principal, donde debe de añadirse la paleta de colores.
+* Controladores de las entradas tipo ctrl + q, las cuales permitan asignar un color a la clase.
 
 Las características antes mencionadas están parcialmente identificadas tras el proceso de
-búsqueda del concepto.
-Para poder implementar la solución, se requerirá necesariamente el confeccionamiento de
-una paleta de colores, la cual debe mostrarse en la barra de herramientas. Se debe mostrar una serie de colores básicos, los cuales al ser seleccionados, deben de poder ser asignados a una clase. Asimismo, la clase debe mostrarse con el color cambiado. Esta modificación es una agregación puntual de funcionalidad sobre el sistema. En
+búsqueda del concepto. Para poder implementar la solución, se requerirá necesariamente el confeccionamiento de
+un nuevo modulo, el cual permita asignar colores a las clases. Se debe poder elegir entre una serie de colores básicos, los cuales al ser seleccionados, deben de poder ser asignados a una clase. Asimismo, la clase debe mostrarse con el color cambiado. Esta modificación es una agregación puntual de funcionalidad sobre el sistema. En
 primera instancia, esto debe reflejarse en un cambio localizado en el código fuente, con lo
 que no deberían propagarse problemas de ningún tipo al efectuar la implementación de la
 solución correctamente, así como tampoco deberían verse afectadas otras
@@ -77,7 +76,7 @@ Aquí va postfactoring xd
 ### 8. Conclusión
 
 La intervención realizada en el sistema se concentró en dos tareas específicas: Construir
-una paleta de colores sencilla para modificar el color de las clases diseñadas en el ambiente general y desarrollar la implementación del comportamiento asociado a la misma. Para ello, se intervino clases de diseño de las clases de un diagrama agregando nuevas características y se elaboró una clase que cumpla la función de paleta de colores para la asignación de colores a una clase, esto último a partir de mecanismos ya disponibles en el sistema.
+un nuevo modulo, el cual permita modificar el color de las clases diseñadas en el ambiente general y desarrollar la implementación del comportamiento asociado a la misma. Para ello, se intervino clases de diseño de las clases de un diagrama agregando nuevas características y se elaboró una clase que cumpla la función de editor de colores para la asignación de colores a una clase, esto último a partir de mecanismos ya disponibles en el sistema.
 
 ### 9. Destacados de código fuente
 
