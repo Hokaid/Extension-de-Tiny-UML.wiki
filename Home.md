@@ -72,28 +72,17 @@ interfaz capaz de controlar el color de una clase y la implementación de la mis
 
 * La primera modificación realizada fue hecha sobre la clase AbstractNode. Dicha modificación consiste en la agregación de una variable que represente el color del elemento, en este caso de las clases. 
 
-### 7. Postfactoring
+<p align="center">
+   <img width="70%"src="https://github.com/Hokaid/Extension-de-Tiny-UML/blob/master/imgs/Code_Image_6.jpeg">
+</p>   
 
-Aquí va postfactoring xd
-
-### 8. Conclusión
-
-La intervención realizada en el sistema se concentró en dos tareas específicas: Construir
-un nuevo modulo, el cual permita modificar el color de las clases diseñadas en el ambiente general y desarrollar la implementación del comportamiento asociado a la misma. Para ello, se intervino clases de diseño de las clases de un diagrama agregando nuevas características y se elaboró una clase que cumpla la función de editor de colores para la asignación de colores a una clase, esto último a partir de mecanismos ya disponibles en el sistema.
-
-### 9. Destacados de código fuente
+* Por defecto la clase Comparment, en su método draw, dibujaba con un color por defecto. Al tener una variable color en AbstractNode, y al ser Comparment una extensión de esta, fue posible remplazar el color asignado por lo retornado por dicha variable previamente creada. 
 
 <p align="center">
    <img width="70%" src="https://github.com/Hokaid/Extension-de-Tiny-UML/blob/master/imgs/Code_Image_1.jpeg">
-</p>   
+</p>  
 
-<p align="center">
-   <img width="70%" src="https://github.com/Hokaid/Extension-de-Tiny-UML/blob/master/imgs/Code_Image_2.jpeg">
-</p>   
-
-<p align="center">
-   <img width="70%" src="https://github.com/Hokaid/Extension-de-Tiny-UML/blob/master/imgs/Code_Image_3.jpeg">
-</p>   
+* La tercera modificación se basa en modificar el constructor y el método clone de la clase ClassElement. Se agregaron los campos relacionados al color, tanto al momento de crearlo como al momento de copiarlo. 
 
 <p align="center">
    <img width="70%" src="https://github.com/Hokaid/Extension-de-Tiny-UML/blob/master/imgs/Code_Image_4.jpeg">
@@ -103,12 +92,33 @@ un nuevo modulo, el cual permita modificar el color de las clases diseñadas en 
    <img width="70%" src="https://github.com/Hokaid/Extension-de-Tiny-UML/blob/master/imgs/Code_Image_5.jpeg">
 </p>   
 
+* La cuarta modificación implica la agregación de un nuevo metodo en la clase DiagramEditor. Dicho método permite que el color asignado al elemento seleccionado sea cambiado. 
+
 <p align="center">
-   <img width="70%"src="https://github.com/Hokaid/Extension-de-Tiny-UML/blob/master/imgs/Code_Image_6.jpeg">
+   <img width="70%" src="https://github.com/Hokaid/Extension-de-Tiny-UML/blob/master/imgs/Code_Image_3.jpeg">
+</p> 
+
+* El quinto y ultimo paso consiste en agregar las llamadas a los eventos relacionados al presionar la tecla "Q". Dicha modificación se realiza en la clase DiagramEditor, en el metodo "installHandlers". 
+
+<p align="center">
+   <img width="70%" src="https://github.com/Hokaid/Extension-de-Tiny-UML/blob/master/imgs/Code_Image_2.jpeg">
 </p>   
 
+### 7. Postfactoring
 
-### 10. Anexos
+Para agregar la funcionalidad que permita la modificación del color de una clase se presento un problema. Al momento de cambiar el color con la tecla "Q", los elementos seleccionados no cambiaban su color. No obstante, al momento de mover un elemento, recién se podía apreciar la actualización del color. Para solucionar dicho problema, se llamo al método "redraw()" en el metodo "recolorSelection()" de la clase DiagramarEditor. Esto ultimo para que se realice la actualización de los colores en el momento en que se presiona la tecla "Q". 
+
+<p align="center">
+   <img width="70%" src="https://github.com/Hokaid/Extension-de-Tiny-UML/blob/master/imgs/Code_Image_3.jpeg">
+</p> 
+
+### 8. Conclusión
+
+La intervención realizada en el sistema se concentró en dos tareas específicas: Construir un nuevo modulo, el cual permita modificar el color de las clases diseñadas en el ambiente general y desarrollar la implementación del comportamiento asociado a la misma. Para ello, se intervino clases de diseño de las clases de un diagrama agregando nuevas características y se elaboró una clase que cumpla la función de editor de colores para la asignación de colores a una clase, esto último a partir de mecanismos ya disponibles en el sistema.
+
+Se logro con éxito la agregación de la funcionalidad, permitiendo cambiar el color de una clase seleccionada. Este cambio se realiza, tras el efecto de presionar una tecla como comando. Esta tecla corresponde a la letra "Q". 
+
+### 9. Anexos
 
 <p align="center">
 <a href="https://imgflip.com/gif/3g12ia"><img src="https://i.imgflip.com/3g12ia.gif" title="made at imgflip.com"/></a>
