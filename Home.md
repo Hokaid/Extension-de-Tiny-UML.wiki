@@ -60,7 +60,7 @@ estudio. Se ha seguido la siguiente nomenclatura: Negro para clases no revisadas
 importantes, Azul para clases identificadas y estudiadas, Rojo para clases modificadas y
 Verde para las clases que se proyectan a agregar. 
 
-(Espacio para imagen)
+<img width="729" height="550" src="https://github.com/Hokaid/Extension-de-Tiny-UML/blob/master/Lista_Analisis_de_Impacto.png">
 
 El diagrama anterior representa el modelo predicho para las modificaciones e incluye
 relaciones reales entre clases del sistema.
