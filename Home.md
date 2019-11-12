@@ -50,7 +50,7 @@ que no deberían propagarse problemas de ningún tipo al efectuar la implementac
 solución correctamente, así como tampoco deberían verse afectadas otras
 funcionalidades nativas de la versión de TinyUML que se está modificando, esto pues la
 modificación no interviene ningún procedimiento propio del programa.
-Se estima que será preciso producir nuevas clases para desarrollar las funcionalidades
+Se estima que no será preciso producir nuevas clases para desarrollar las funcionalidades
 completas.
 
 ### 5. El proceso de aprendizaje
@@ -112,9 +112,11 @@ Para agregar la funcionalidad que permita la modificación del color de una clas
    <img width="70%" src="https://github.com/Hokaid/Extension-de-Tiny-UML/blob/master/imgs/Code_Image_3.jpeg">
 </p> 
 
+Además del especificado, no se ha presentado otro problema durante la implementación de la funcionalidad propuesta. En ese sentido, la arquitectura modular del codigo del sistema no ha sido alterado significativamente. Asimismo, tampoco fue necesario la adición de nuevas clases para cumplir con el requerimiento. 
+
 ### 8. Conclusión
 
-La intervención realizada en el sistema se concentró en dos tareas específicas: Construir un nuevo modulo, el cual permita modificar el color de las clases diseñadas en el ambiente general y desarrollar la implementación del comportamiento asociado a la misma. Para ello, se intervino clases de diseño de las clases de un diagrama agregando nuevas características y se elaboró una clase que cumpla la función de editor de colores para la asignación de colores a una clase, esto último a partir de mecanismos ya disponibles en el sistema.
+La intervención realizada en el sistema se concentró en dos tareas específicas: Construir un nuevo modulo, el cual permita modificar el color de las clases diseñadas en el ambiente general y desarrollar la implementación del comportamiento asociado a la misma. Para ello, se intervino clases de diseño de las clases de un diagrama agregando nuevas características y se elaboró nuevos metodos que cumplan la función de editor de colores para la asignación de colores a una clase, esto último a partir de mecanismos ya disponibles en el sistema.
 
 Se logro con éxito la agregación de la funcionalidad, permitiendo cambiar el color de una clase seleccionada. Este cambio se realiza, tras el efecto de presionar una tecla como comando. Esta tecla corresponde a la letra "Q". 
 
