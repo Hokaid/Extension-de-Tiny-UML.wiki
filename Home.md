@@ -112,7 +112,7 @@ Para agregar la funcionalidad que permita la modificación del color de una clas
    <img width="70%" src="https://github.com/Hokaid/Extension-de-Tiny-UML/blob/master/imgs/Code_Image_3.jpeg">
 </p> 
 
-Además del especificado, no se ha presentado otro problema durante la implementación de la funcionalidad propuesta. En ese sentido, la arquitectura modular del codigo del sistema no ha sido alterado significativamente. Asimismo, tampoco fue necesario la adición de nuevas clases para cumplir con el requerimiento. 
+Además del especificado, no se ha presentado otro problema durante la implementación de la funcionalidad propuesta. En ese sentido, la arquitectura modular del codigo del sistema no ha sido alterada significativamente. Asimismo, tampoco fue necesario la adición de nuevas clases para cumplir con el requerimiento. 
 
 ### 8. Conclusión
 
