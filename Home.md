@@ -2,9 +2,9 @@
 
 ## Integrantes:
 
-* Geral Esteen Castillo Arredondo
-* Fiorella Barrientos Villalta
-* Franco Moloche Garcia
+* Geral Esteen Castillo Arredondo (Hokaid)
+* Fiorella Barrientos Villalta (lafifii)
+* Franco Moloche Garcia (francoMG)
 
 ## Descripción de TinyUML
 
@@ -70,18 +70,22 @@ relaciones reales entre clases del sistema.
 La adición de la solicitud propuesta tiene, por lo menos, tres partes: : la formulación de una
 interfaz capaz de controlar el color de una clase y la implementación de la misma:
 
+* Hecho por Franco Moloche
 * La primera modificación realizada fue hecha sobre la clase AbstractNode. Dicha modificación consiste en la agregación de una variable que represente el color del elemento, en este caso de las clases. 
 
 <p align="center">
    <img width="70%"src="https://github.com/Hokaid/Extension-de-Tiny-UML/blob/master/imgs/Code_Image_6.jpeg">
 </p>   
 
+* Hecho por Franco Moloche
 * Por defecto la clase Comparment, en su método draw, dibujaba con un color por defecto. Al tener una variable color en AbstractNode, y al ser Comparment una extensión de esta, fue posible remplazar el color asignado por lo retornado por dicha variable previamente creada. 
 
 <p align="center">
    <img width="70%" src="https://github.com/Hokaid/Extension-de-Tiny-UML/blob/master/imgs/Code_Image_1.jpeg">
 </p>  
 
+
+* Hecho por Geral Castillo
 * La tercera modificación se basa en modificar el constructor y el método clone de la clase ClassElement. Se agregaron los campos relacionados al color, tanto al momento de crearlo como al momento de copiarlo. 
 
 <p align="center">
@@ -92,12 +96,14 @@ interfaz capaz de controlar el color de una clase y la implementación de la mis
    <img width="70%" src="https://github.com/Hokaid/Extension-de-Tiny-UML/blob/master/imgs/Code_Image_5.jpeg">
 </p>   
 
+* Hecho por Fiorella Barrientos
 * La cuarta modificación implica la agregación de un nuevo metodo en la clase DiagramEditor. Dicho método permite que el color asignado al elemento seleccionado sea cambiado. 
 
 <p align="center">
    <img width="70%" src="https://github.com/Hokaid/Extension-de-Tiny-UML/blob/master/imgs/Code_Image_3.jpeg">
 </p> 
 
+* Hecho por Fiorella Barrientos
 * El quinto y ultimo paso consiste en agregar las llamadas a los eventos relacionados al presionar la tecla "Q". Dicha modificación se realiza en la clase DiagramEditor, en el metodo "installHandlers". 
 
 <p align="center">
